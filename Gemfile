@@ -66,5 +66,5 @@ gem "prawn-table", "~> 0.2"
 gem "roo", "~> 4.0"
 gem "csv", "~> 3.3"
 
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails", "~> 3.11"
